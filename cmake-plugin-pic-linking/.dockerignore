@@ -1,0 +1,15 @@
+# Docker ignore file
+.git
+.gitignore
+.github
+tests
+solution.sh
+run-tests.sh
+*.pyc
+__pycache__
+.pytest_cache
+build/
+.venv
+.tbench-testing
+.DS_Store
+README.md
